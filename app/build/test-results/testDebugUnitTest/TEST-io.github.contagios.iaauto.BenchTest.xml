@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.contagios.iaauto.BenchTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-25T11:11:07.380Z" hostname="runnervmee2he" time="0.05">
+  <properties/>
+  <testcase name="regrasDeSegurancaPresentes" classname="io.github.contagios.iaauto.BenchTest" time="0.032"/>
+  <testcase name="cincoItensUnicos" classname="io.github.contagios.iaauto.BenchTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

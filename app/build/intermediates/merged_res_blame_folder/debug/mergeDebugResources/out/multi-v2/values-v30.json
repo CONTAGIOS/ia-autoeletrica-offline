@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "io.github.contagios.iaauto.app-mergeDebugResources-31:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/runner/.gradle/caches/9.3.1/transforms/d6133cd3369ce683a127a2ec40e0f71c/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

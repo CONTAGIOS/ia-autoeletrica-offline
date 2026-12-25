@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.contagios.iaauto.JsonTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-25T11:11:07.434Z" hostname="runnervmee2he" time="0.032">
+  <properties/>
+  <testcase name="escapa" classname="io.github.contagios.iaauto.JsonTest" time="0.006"/>
+  <testcase name="valores" classname="io.github.contagios.iaauto.JsonTest" time="0.026"/>
+  <testcase name="acentosFicam" classname="io.github.contagios.iaauto.JsonTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

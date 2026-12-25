@@ -1,0 +1,3 @@
+io.github.contagios.iaauto
+string app_name
+xml data_extraction_rules

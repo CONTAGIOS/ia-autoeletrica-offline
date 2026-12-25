@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "io.github.contagios.iaauto.app-debug-33:/xml_data_extraction_rules.xml.flat",
+        "source": "io.github.contagios.iaauto.app-main-35:/xml/data_extraction_rules.xml"
+    }
+]

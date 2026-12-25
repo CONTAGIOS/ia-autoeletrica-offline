@@ -1,0 +1,7 @@
+io.github.contagios.iaauto.app-pngs-0 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/build/generated/res/pngs/debug
+io.github.contagios.iaauto.app-updated_navigation_xml-1 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/build/generated/updated_navigation_xml/debug
+io.github.contagios.iaauto.app-packageDebugResources-2 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+io.github.contagios.iaauto.app-packageDebugResources-3 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+io.github.contagios.iaauto.app-debug-4 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/build/intermediates/merged_res/debug/mergeDebugResources
+io.github.contagios.iaauto.app-debug-5 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/src/debug/res
+io.github.contagios.iaauto.app-main-6 /home/runner/work/ia-autoeletrica-offline/ia-autoeletrica-offline/app/src/main/res
